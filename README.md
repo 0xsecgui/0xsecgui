@@ -53,7 +53,7 @@
     <td align="center"><img src="./assets/toolbox/azure.png" alt="Azure" width="150" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="./assets/toolbox/linux.png" alt="Linux" width="150" /></td>
+    <td align="center"><img src="./assets/toolbox/linux.png" alt="Linux" width="130" /></td>
     <td align="center"><img src="./assets/toolbox/kali-linux.png" alt="Kali Linux" width="150" /></td>
     <td align="center"><img src="./assets/toolbox/cisco-meraki.png" alt="Cisco Meraki" width="150" /></td>
     <td align="center"><img src="./assets/toolbox/tcp-ip.png" alt="TCP/IP" width="150" /></td>
