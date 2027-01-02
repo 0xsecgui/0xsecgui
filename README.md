@@ -43,42 +43,48 @@
 
 <p>Tools and technologies used in professional work, practical learning and controlled labs.</p>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center"><img src="./assets/toolbox/windows.png" alt="Windows" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/active-directory.png" alt="Active Directory" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/group-policy.png" alt="Group Policy" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/azure.png" alt="Azure" width="150" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/toolbox/linux.png" alt="Linux" width="130" /></td>
-    <td align="center"><img src="./assets/toolbox/kali-linux.png" alt="Kali Linux" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/cisco-meraki.png" alt="Cisco Meraki" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/tcp-ip.png" alt="TCP/IP" width="150" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/toolbox/wireshark.png" alt="Wireshark" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/hardware-support.png" alt="Hardware Support" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/networking.png" alt="Networking" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/burp-suite.png" alt="Burp Suite" width="150" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/toolbox/socradar.png" alt="SOCRadar" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/hudson-rock.png" alt="Hudson Rock" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/python.png" alt="Python" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/html.png" alt="HTML" width="150" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/toolbox/css.png" alt="CSS" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/javascript.png" alt="JavaScript" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/git.png" alt="Git" width="150" /></td>
-    <td align="center"><img src="./assets/toolbox/github.png" alt="GitHub" width="150" /></td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="./assets/toolbox/windows.png" alt="Windows" width="140" />
+  <img src="./assets/toolbox/active-directory.png" alt="Active Directory" width="140" />
+  <img src="./assets/toolbox/group-policy.png" alt="Group Policy" width="140" />
+  <img src="./assets/toolbox/azure.png" alt="Azure" width="140" />
+  <img src="./assets/toolbox/linux.png" alt="Linux" width="140" />
+  <img src="./assets/toolbox/kali-linux.png" alt="Kali Linux" width="140" />
+  <img src="./assets/toolbox/cisco-meraki.png" alt="Cisco Meraki" width="140" />
+  <img src="./assets/toolbox/tcp-ip.png" alt="TCP/IP" width="140" />
+  <img src="./assets/toolbox/wireshark.png" alt="Wireshark" width="140" />
+  <img src="./assets/toolbox/hardware-support.png" alt="Hardware Support" width="140" />
+  <img src="./assets/toolbox/networking.png" alt="Networking" width="140" />
+  <img src="./assets/toolbox/burp-suite.png" alt="Burp Suite" width="140" />
+  <img src="./assets/toolbox/python.png" alt="Python" width="140" />
+  <img src="./assets/toolbox/html.png" alt="HTML" width="140" />
+  <img src="./assets/toolbox/css.png" alt="CSS" width="140" />
+  <img src="./assets/toolbox/javascript.png" alt="JavaScript" width="140" />
+  <img src="./assets/toolbox/git.png" alt="Git" width="140" />
+  <img src="./assets/toolbox/github.png" alt="GitHub" width="140" />
+  <img src="./assets/toolbox/nmap.png" alt="Nmap" width="140" />
+  <img src="./assets/toolbox/nuclei.png" alt="Nuclei" width="140" />
+  <img src="./assets/toolbox/wpscan.png" alt="WPScan" width="140" />
+  <img src="./assets/toolbox/powershell.png" alt="PowerShell" width="140" />
+  <img src="./assets/toolbox/bash.png" alt="Bash" width="140" />
+  <img src="./assets/toolbox/socradar.png" alt="SOCRadar" width="140" />
+  <img src="./assets/toolbox/hudson-rock.png" alt="Hudson Rock" width="140" />
+  <img src="./assets/toolbox/shodan.png" alt="Shodan" width="140" />
+  <img src="./assets/toolbox/maltego.png" alt="Maltego" width="140" />
+  <img src="./assets/toolbox/theharvester.png" alt="theHarvester" width="140" />
+  <img src="./assets/toolbox/virustotal.png" alt="VirusTotal" width="140" />
+  <img src="./assets/toolbox/microsoft-defender.png" alt="Microsoft Defender" width="140" />
+  <img src="./assets/toolbox/sysmon.png" alt="Sysmon" width="140" />
+  <img src="./assets/toolbox/snort.png" alt="Snort" width="140" />
+  <img src="./assets/toolbox/mitre-attack.png" alt="MITRE ATT&CK" width="140" />
+  <img src="./assets/toolbox/autopsy.png" alt="Autopsy" width="140" />
+  <img src="./assets/toolbox/ftk-imager.png" alt="FTK Imager" width="140" />
+  <img src="./assets/toolbox/volatility.png" alt="Volatility" width="140" />
+  <img src="./assets/toolbox/cyberchef.png" alt="CyberChef" width="140" />
+  <img src="./assets/toolbox/iso-27001.png" alt="ISO 27001" width="140" />
+  <img src="./assets/toolbox/nis2.png" alt="NIS2" width="140" />
+  <img src="./assets/toolbox/itil.png" alt="ITIL" width="140" />
+</p>
 
 ## `05 // SELECTED WORK`
 
